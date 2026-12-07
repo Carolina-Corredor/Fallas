@@ -1,6 +1,6 @@
 # Análisis de Vibraciones y Diagnóstico de Fallas en Máquinas Rotativas
 
-Este repositorio contiene material práctico en Python para el estudio y análisis de señales de vibración orientadas al mantenimiento predictivo y diagnóstico de fallas mecánicas. Incluye tanto la simulación de escenarios en una centrífuga clínica como el procesamiento de señales reales de acelerometría.
+Este repositorio contiene material práctico en Python para el estudio y análisis de señales de vibración orientadas al mantenimiento predictivo y diagnóstico de fallas en equipo biomédico. Incluye tanto la simulación de escenarios en una centrífuga clínica como el procesamiento de señales reales de acelerometría.
 
 ---
 
